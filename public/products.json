@@ -1,0 +1,8 @@
+[
+  { "id": "rocoto-relleno", "nombre": "Rocoto relleno", "precio": 22, "descripcion": "El clásico de Arequipa: rocoto horneado relleno de carne, maní y especias, con queso gratinado y pastel de papa.", "imagen": "images/rocoto-relleno.svg", "categoria": "CLÁSICO AREQUIPEÑO", "posicion": [-1.7, 1.12, 0.7] },
+  { "id": "adobo-arequipeno", "nombre": "Adobo arequipeño", "precio": 25, "descripcion": "Cerdo marinado en chicha de jora y ají panca, cocido a fuego lento. Se sirve con pan de tres puntas.", "imagen": "images/adobo-arequipeno.svg", "categoria": "PLATO DE FONDO", "posicion": [0.2, 1.14, 0.8] },
+  { "id": "chupe-camarones", "nombre": "Chupe de camarones", "precio": 32, "descripcion": "Sopa espesa de camarones de río, con choclo, queso, huevo y un toque de rocoto. Contundente y con mucho sabor.", "imagen": "images/chupe-camarones.svg", "categoria": "SOPA DE LA CASA", "posicion": [2.0, 1.14, 0.7] },
+  { "id": "ocopa-arequipena", "nombre": "Ocopa arequipeña", "precio": 18, "descripcion": "Papas amarillas bañadas en crema de huacatay, ají y maní, con huevo y aceitunas. Fresca y cremosa.", "imagen": "images/ocopa-arequipena.svg", "categoria": "ENTRADA", "posicion": [1.9, 1.08, -0.75] },
+  { "id": "queso-helado", "nombre": "Queso helado", "precio": 8, "descripcion": "El postre helado más famoso de Arequipa: leche, coco y canela, con una textura suave y cremosa.", "imagen": "images/queso-helado.svg", "categoria": "POSTRE", "posicion": [-2.2, 1.36, -1.45] },
+  { "id": "chicha-de-jora", "nombre": "Chicha de jora", "precio": 7, "descripcion": "Bebida tradicional de maíz fermentado, servida bien fría. Va perfecta con cualquier plato picante.", "imagen": "images/chicha-de-jora.svg", "categoria": "BEBIDA TRADICIONAL", "posicion": [-1.4, 1.4, -1.45] }
+]

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1A365D" />
+    <meta name="description" content="Recorre nuestro restaurante arequipeño en 3D, descubre los platos y haz tu pedido por WhatsApp." />
+    <title>El Rocoto · Cocina arequipeña en 3D</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="./" aria-label="El Rocoto, inicio"><span class="brand-icon">r<span>·</span></span><span>el rocoto<small>COCINA AREQUIPEÑA</small></span></a>
+      <nav aria-label="Navegación"><a href="#explorar" class="nav-active">Explora el local</a><a href="#productos">Nuestra carta</a></nav>
+      <span class="location">Arequipa, Perú <span>·</span> Sabor de la casa</span>
+    </header>
+    <main>
+      <section class="intro" id="explorar">
+        <div><p class="eyebrow">UNA NUEVA FORMA DE ELEGIR</p><h1>Tu próximo plato favorito,<br />a un toque de distancia<span>.</span></h1><p class="lead">Entra, recorre el comedor y descubre lo que cocinamos para ti.</p></div>
+        <div class="intro-note"><span class="orbit-icon">◎</span><p>Un pequeño recorrido.<br /><strong>Muchas cosas por descubrir.</strong></p></div>
+      </section>
+      <section class="experience" aria-label="Visor interactivo del restaurante">
+        <div class="viewer" id="viewer">
+          <div id="canvas-host"></div>
+          <div class="viewer-top"><span class="view-tag"><span></span> EXPLORA EN 3D</span><span id="model-status" class="model-status">Preparando el recorrido</span></div>
+          <div class="scene-caption"><span>BIENVENIDO A EL ROCOTO</span><h2>Siéntate a la mesa.<br />Elige tu antojo.</h2></div>
+          <div class="viewer-actions"><button id="overview" class="glass-button" type="button">⌂ <span>Vista general</span></button><button id="debug" class="glass-button" type="button" aria-pressed="false">⌖ <span>Debug</span></button></div>
+          <div class="viewer-hint">↔ Arrastra para explorar <span>·</span> Pellizca para acercarte <span>·</span> Toca un punto</div>
+          <div id="loader" class="loader" role="status"><span class="loader-mark">r·</span><h2>Ya casi te sentamos.</h2><p id="load-label">Preparando tu visita…</p><progress id="progress" max="100" aria-label="Progreso de carga"></progress></div>
+          <div id="viewer-error" class="viewer-error" hidden><h2>No pudimos iniciar el visor 3D.</h2><p>Puedes seguir explorando los productos en la carta.</p></div>
+        </div>
+        <aside class="side-panel">
+          <div class="panel-heading"><span class="eyebrow">ELIGE TU MOMENTO</span><span class="small-icon">✳</span></div>
+          <div id="welcome-card"><h2>Algo rico<br />te espera en la mesa.</h2><p>Toca los puntos del local o elige un plato de nuestra carta para conocerlo mejor.</p><div class="instruction"><span>◎</span><div><strong>Explora a tu ritmo</strong><p>Gira el local y acércate a los detalles.</p></div></div><div class="instruction"><span>＋</span><div><strong>Descubre y elige</strong><p>Cada plato tiene una historia y un sabor.</p></div></div><div class="instruction"><span>↗</span><div><strong>Pídelo por WhatsApp</strong><p>Te atendemos personalmente.</p></div></div><div class="welcome-footer">Buen sabor. Buen momento.</div></div>
+          <article id="product-card" hidden aria-live="polite"><button id="close-card" class="close" aria-label="Cerrar producto" type="button">×</button><img id="card-image" alt="" /><p class="eyebrow" id="card-category"></p><h2 id="card-name"></h2><p id="card-description"></p><div class="price-line"><span>Hecho al momento</span><strong id="card-price"></strong></div><a id="whatsapp" class="primary-button" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a><p id="order-note" class="order-note">Tu pedido se coordina directamente con el local.</p></article>
+        </aside>
+      </section>
+      <section class="menu-section" id="productos"><div class="menu-heading"><div><p class="eyebrow">DE NUESTRA COCINA A TU MESA</p><h2>Los platos de la casa</h2></div><span id="product-count"></span></div><div id="product-list" class="product-list"></div><p id="notice" class="notice" role="status"></p></section>
+    </main>
+    <footer><span class="footer-brand">el rocoto<span>·</span></span><p>Cocina arequipeña. Sabor de verdad.</p><span>EXPLORA · DESCUBRE · DISFRUTA</span></footer>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>

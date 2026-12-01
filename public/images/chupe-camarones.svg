@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360"><defs><radialGradient id="b"><stop stop-color="#f3e8d6"/><stop offset="1" stop-color="#d9c3a3"/></radialGradient></defs><path fill="url(#b)" d="M0 0h480v360H0z"/>
+<ellipse cx="240" cy="298" rx="140" ry="20" fill="#8b6f4e" opacity=".22"/><path d="M92 185h296l-28 92c-8 28-232 28-240 0z" fill="#f3efe4"/><ellipse cx="240" cy="185" rx="148" ry="54" fill="#fffaf0"/><ellipse cx="240" cy="185" rx="130" ry="43" fill="#e0782b"/>
+<ellipse cx="200" cy="175" rx="26" ry="12" fill="#f0b199"/><path d="M178 172c-8-4-12 4-6 8" stroke="#d98b6f" stroke-width="3" fill="none"/>
+<ellipse cx="285" cy="190" rx="24" ry="11" fill="#f0b199"/><circle cx="240" cy="188" r="17" fill="#f6e7a1"/><circle cx="240" cy="188" r="7" fill="#fff6c8"/>
+<circle cx="170" cy="195" r="6" fill="#f3d27a"/><circle cx="310" cy="176" r="6" fill="#f3d27a"/><circle cx="215" cy="205" r="5" fill="#7aa05a"/>
+<path d="M190 100c-14-16 8-22-2-40m50 38c-14-16 8-22-2-40m50 40c-14-16 8-22-2-40" fill="none" stroke="#fff" stroke-width="5" opacity=".5"/></svg>
